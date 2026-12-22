@@ -1,0 +1,6 @@
+{
+  "name": "강남 달토 - 달리는토끼 런닝래빗",
+  "description": "강남 달토(달리는토끼, 런닝래빗) 하이퍼블릭 가라오케 안내 웹사이트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
